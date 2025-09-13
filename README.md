@@ -2,9 +2,6 @@ Edita README.md con:
 
 Título: "Aprediendo git, con mi proyecto backend"
 
-asdfghjklñ{ñlkjhgfdsdfghjklñ{ñlkjhgfdhjkl}} jhgsghsj ahbhdd  z
+Descripción: práctica de backend con Node.js
 
-Autor: Isabel Estrada Ocampo      
- hola hello hooooo asdfghjklñ{}
-hjhdjhkjsjkhksh
-jdcsdfghjklmjxdfghjklñ{} bbdhgdhch nbjdhjhcjhhiosjhjhycuiyuisyu
+Autor: Isabel Estrada Ocampo 3246277294
